@@ -7,3 +7,5 @@
 Иллюстрация создана для проекта. Подписи к карточкам можно отредактировать в `index.html`.
 
 Репозиторий проекта — https://github.com/sshpaakk/zakrivayuschiy-teg-ad
+
+[Открыть опубликованный сайт](https://sshpaakk.github.io/zakrivayuschiy-teg-ad/)
